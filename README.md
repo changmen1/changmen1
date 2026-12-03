@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/韩吉.jpg" width="100%" style="transform: rotate(-90deg);" alt="tatakai" />
+  <img src="./assets/韩吉.jpg" width="100%"  alt="tatakai" />
 </p>
 
 ## ✦ 最近在做
